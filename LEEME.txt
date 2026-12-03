@@ -1,0 +1,14 @@
+APEX GP 5 - PAQUETE COMPLETO (listo para subir)
+
+CONTENIDO: index.html (el juego entero) + vercel.json + netlify.toml.
+ARREGLO ONLINE: PeerJS se carga ahora desde varios servidores seguidos (archivo local peerjs.min.js si existe, jsDelivr, cdnjs y unpkg),
+asi que si la red bloquea unpkg.com usa otro. Si el ordenador del colegio bloquea TODOS, usa datos del movil.
+
+OPCIONAL (mas robusto): descarga https://cdn.jsdelivr.net/npm/peerjs@1.5.2/dist/peerjs.min.js, guardalo como peerjs.min.js
+junto a index.html y sube la carpeta: el juego lo usara primero y no dependera de ningun CDN.
+
+SUBIR A NETLIFY: app.netlify.com/drop -> arrastra la carpeta (o el ZIP). Para actualizar, en Netlify > Deploys arrastra la carpeta de nuevo.
+SUBIR A VERCEL: vercel.com/drop -> arrastra la carpeta. Desactiva Vercel Authentication en Settings > Deployment Protection.
+
+INVITAR: en la sala pulsa 'Copiar enlace de invitacion' y pasalo a tus amigos.
+CONTROLES: W acelerar | S frenar/marcha atras | A izq | D der | SHIFT derrapar | P boxes | R reaparecer/grua | C camara | M sonido | Esc pausa
